@@ -17,7 +17,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ==================== ШАПКА ==================== */
+/*    ШАПКА    */
 header {
     background-color: #0F766E;
     padding: 20px;
@@ -30,7 +30,7 @@ header h1 {
     color: #FFFFFF;
 }
 
-/* ==================== ОСНОВНОЕ ==================== */
+/*    ОСНОВНОЕ    */
 main {
     flex: 1;
     display: flex;
@@ -62,7 +62,7 @@ main {
     right: -250px;
 }
 
-/* ==================== ФОРМА ==================== */
+/*    ФОРМА    */
 .registration-form {
     position: relative;
     z-index: 2;
@@ -147,7 +147,7 @@ button:hover {
     background-color: #5EEAD4;
 }
 
-/* ==================== ПОДВАЛ ==================== */
+/*    ПОДВАЛ    */
 footer {
     padding: 20px 16px;
     text-align: center;
@@ -155,15 +155,13 @@ footer {
     color: #F8FAFC;
 }
 
-/* ==================== АДАПТИВ ==================== */
-/* Фото уезжает слишком далеко — придержим его */
+/*    АДАПТИВ    */
 @media (max-width: 1300px) {
     .form-container:hover .form-photo {
         right: -20px;
     }
 }
 
-/* На планшетах фото мешает — прячем */
 @media (max-width: 1024px) {
     .form-photo {
         display: none;

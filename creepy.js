@@ -65,7 +65,6 @@
             vx: (Math.random() - 0.5) * 0.3,
             vy: -Math.random() * 0.25 - 0.05,
             a: Math.random() * 0.6 + 0.2,
-            // красноватые/мясные оттенки
             hue: Math.random() < 0.6 ? 350 : 170 
         });
     }

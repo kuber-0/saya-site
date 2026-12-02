@@ -1,4 +1,4 @@
-/* ==================== ОБЩИЕ НАСТРОЙКИ ==================== */
+/*   ОБЩИЕ НАСТРОЙКИ   */
 * {
     box-sizing: border-box;
 }
@@ -19,7 +19,7 @@ img {
     max-width: 100%;
 }
 
-/* ==================== ШАПКА ==================== */
+/*   ШАПКА   */
 header {
     position: relative;
     z-index: 120;
@@ -93,7 +93,7 @@ header nav a:hover {
     background-color: #5EEAD4;
 }
 
-/* ==================== ФОТО + ТЕКСТ ==================== */
+/*   ФОТО + ТЕКСТ  */
 .info {
     display: flex;
     width: 100%;
@@ -131,7 +131,7 @@ header nav a:hover {
     color: #C7D2FE;
 }
 
-/* ==================== СЕКЦИИ ==================== */
+/*   СЕКЦИИ  */
 section {
     padding: 40px;
     background-color: #17344A;
@@ -197,7 +197,7 @@ section h3 {
     transform: translateX(8px);
 }
 
-/* ==================== КАРТОЧКИ ==================== */
+/*  КАРТОЧКИ  */
 .cards-section {
     padding: 60px 8%;
     background-color: #0F172A;
@@ -281,7 +281,7 @@ section h3 {
     transform: scale(1.05);
 }
 
-/* ==================== ПОДВАЛ ==================== */
+/*  ПОДВАЛ  */
 footer {
     text-align: center;
     padding: 30px 16px;
@@ -315,7 +315,7 @@ footer p:hover .secret {
     50%      { opacity: 0.5; }
 }
 
-/* ==================== КНОПКА «НАВЕРХ» ==================== */
+/*  КНОПКА НАВЕРХ  */
 .home-button {
     position: fixed;
     bottom: 25px;
@@ -339,7 +339,7 @@ footer p:hover .secret {
     background-color: #5EEAD4;
 }
 
-/* ==================== МУЗЫКАЛЬНЫЙ ПЛЕЕР ==================== */
+/*  МУЗЫКАЛЬНЫЙ ПЛЕЕР  */
 .music-player {
     position: fixed;
     left: 20px;
@@ -410,7 +410,7 @@ footer p:hover .secret {
     text-overflow: ellipsis;
 }
 
-/* --- Кнопки плеера: 5 в ряд --- */
+/*  Кнопки плеера: 5 в ряд  */
 .player-controls {
     display: flex;
     justify-content: space-between;
@@ -464,7 +464,7 @@ footer p:hover .secret {
     box-shadow: 0 0 10px rgba(94, 234, 212, 0.4);
 }
 
-/* режим «повтор одного трека» */
+/* режим повтор одного трека */
 .player-btn.active.one {
     background: rgba(94, 234, 212, 0.15);
 }
@@ -484,7 +484,7 @@ footer p:hover .secret {
     color: #ff8fa3;
 }
 
-/* --- Прогресс и громкость --- */
+/*  Прогресс и громкость  */
 .player-progress {
     display: flex;
     align-items: center;
@@ -538,7 +538,7 @@ footer p:hover .secret {
     cursor: pointer;
 }
 
-/* ==================== ПЛАНШЕТ ==================== */
+/*  ПЛАНШЕТ  */
 @media (max-width: 900px) {
     .info {
         flex-direction: column;
@@ -576,7 +576,7 @@ footer p:hover .secret {
     }
 }
 
-/* ==================== МОБИЛЬНОЕ МЕНЮ ==================== */
+/*  МОБИЛЬНОЕ МЕНЮ  */
 @media (max-width: 860px) {
     header {
         justify-content: flex-end;
@@ -625,7 +625,7 @@ footer p:hover .secret {
     }
 }
 
-/* ==================== ТЕЛЕФОН ==================== */
+/*  ТЕЛЕФОН  */
 @media (max-width: 700px) {
     .foto-my img {
         height: 300px;
@@ -662,8 +662,6 @@ footer p:hover .secret {
         border-radius: 18px;
     }
 
-    /* у «левых» карточек картинка в HTML идёт второй —
-       column-reverse поднимает её наверх */
     .card-left {
         flex-direction: column-reverse;
     }
@@ -692,63 +690,5 @@ footer p:hover .secret {
 
     footer {
         font-size: 16px;
-    }
-}
-
-/* ==================== ПЛЕЕР НА ТЕЛЕФОНЕ ==================== */
-@media (max-width: 768px) {
-    .music-player {
-        left: 10px;
-        bottom: 10px;
-        flex-direction: column-reverse;
-        align-items: flex-start;
-        gap: 10px;
-    }
-
-    .player-body {
-        width: calc(100vw - 110px);
-        max-width: 320px;
-        padding: 12px;
-    }
-
-    .player-toggle {
-        width: 46px;
-        height: 46px;
-        font-size: 18px;
-    }
-
-    .player-btn {
-        width: 32px;
-        height: 32px;
-        font-size: 13px;
-    }
-
-    .player-btn.play {
-        width: 40px;
-        height: 40px;
-        font-size: 15px;
-    }
-
-    .player-btn.like {
-        font-size: 16px;
-    }
-
-    .home-button {
-        width: 44px;
-        height: 44px;
-        right: 16px;
-        bottom: 16px;
-        font-size: 18px;
-    }
-}
-
-/* Отключаем «залипание» ховеров на тач-устройствах */
-@media (hover: none) {
-    .card:hover,
-    .facts li:hover,
-    .hobbies li:hover,
-    .home-button:hover,
-    .player-toggle:hover {
-        transform: none;
     }
 }
